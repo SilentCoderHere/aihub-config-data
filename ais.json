@@ -885,12 +885,12 @@
       ]
     },
     {
-      "name": "Deepshi",
+      "name": "Hypercove",
       "website": "https://deepshi.ai/chat",
       "pricing": "freemium",
       "privacy": "friendly",
       "login_required": false,
-      "best_for": ["conversation", "creative thinking", "image generation"]
+      "best_for": ["conversation", "uncensured", "multimodal generation"]
     },
     {
       "name": "Atlas Cloud",
