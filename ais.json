@@ -1243,6 +1243,14 @@
       "privacy": "neutral",
       "login_required": false,
       "best_for": ["live translation", "captioning", "interpretation"]
+    },
+    {
+      "name": "GPTSubtitler",
+      "website": "https://gptsubtitler.com/",
+      "pricing": "freemium",
+      "privacy": "friendly",
+      "login_required": true,
+      "best_for": ["subtitle translation", "video subtitles", "srt translation"]
     }
   ],
   "presentation maker": [
