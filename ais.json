@@ -1099,6 +1099,14 @@
       "privacy": "neutral",
       "login_required": true,
       "best_for": ["Bible study", "faith questions", "Catholic research"]
+    },
+    {
+      "name": "Pi",
+      "website": "https://pi.ai/talk",
+      "pricing": "free",
+      "privacy": "avoid",
+      "login_required": true,
+      "best_for": ["conversation", "brainstorming", "emotional support"]
     }
   ],
   "music generator": [
