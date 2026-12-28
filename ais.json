@@ -1397,6 +1397,14 @@
       "privacy": "neutral",
       "login_required": false,
       "best_for": ["coding", "writing", "research"]
+    },
+    {
+      "name": "Dreemy AI",
+      "website": "https://www.dreemy.ai/en",
+      "pricing": "freemium",
+      "privacy": "avoid",
+      "login_required": false,
+      "best_for": ["roleplay", "image generation", "video generation"]
     }
   ]
 }
