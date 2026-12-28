@@ -1333,6 +1333,14 @@
       "privacy": "neutral",
       "login_required": true,
       "best_for": ["coding", "debugging", "app development"]
+    },
+    {
+      "name": "Muse",
+      "website": "https://muse.ai/",
+      "pricing": "freemium",
+      "privacy": "neutral",
+      "login_required": true,
+      "best_for": ["personal tasks", "productivity", "email management", "shopping"]
     }
   ]
 }
