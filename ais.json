@@ -1217,6 +1217,14 @@
       "privacy": "neutral",
       "login_required": true,
       "best_for": ["coding", "research", "cybersecurity"]
+    },
+    {
+      "name": "Coarena",
+      "website": "https://coarena.ai/",
+      "pricing": "freemium",
+      "privacy": "avoid",
+      "login_required": true,
+      "best_for": ["research", "benchmarking", "computer-use agents"]
     }
   ],
   "translator": [
