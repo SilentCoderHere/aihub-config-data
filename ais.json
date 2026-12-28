@@ -1249,6 +1249,14 @@
       "privacy": "avoid",
       "login_required": true,
       "best_for": ["research", "benchmarking", "computer-use agents"]
+    },
+    {
+      "name": "KI-Campus (AI Campus)",
+      "website": "https://ki-campus.org/en",
+      "pricing": "free",
+      "privacy": "neutral",
+      "login_required": true,
+      "best_for": ["AI literacy courses", "research", "learning with an AI tutor"]
     }
   ],
   "translator": [
