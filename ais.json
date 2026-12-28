@@ -1373,6 +1373,14 @@
       "privacy": "neutral",
       "login_required": true,
       "best_for": ["personal tasks", "productivity", "email management", "shopping"]
+    },
+    {
+      "name": "Puter",
+      "website": "https://bold-spider-9493fdfdbdbdbdbdbbffbbffbfdbf.puter.site/",
+      "pricing": "freemium",
+      "privacy": "neutral",
+      "login_required": false,
+      "best_for": ["coding", "writing", "research"]
     }
   ]
 }
