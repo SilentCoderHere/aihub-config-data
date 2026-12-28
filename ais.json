@@ -1257,6 +1257,14 @@
       "privacy": "neutral",
       "login_required": true,
       "best_for": ["AI literacy courses", "research", "learning with an AI tutor"]
+    },
+    {
+      "name": "MiroFish",
+      "website": "https://www.mirofish.ai",
+      "pricing": "free",
+      "privacy": "neutral",
+      "login_required": false,
+      "best_for": ["scenario prediction", "social simulation", "research"]
     }
   ],
   "translator": [
