@@ -1265,6 +1265,14 @@
       "privacy": "neutral",
       "login_required": false,
       "best_for": ["scenario prediction", "social simulation", "research"]
+    },
+    {
+      "name": "WolframAlpha",
+      "website": "https://www.wolframalpha.com",
+      "pricing": "freemium",
+      "privacy": "neutral",
+      "login_required": false,
+      "best_for": ["research", "math", "data analysis"]
     }
   ],
   "translator": [
