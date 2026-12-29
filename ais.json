@@ -1085,7 +1085,7 @@
       "best_for": ["chat", "research", "brainstorming"]
     },
     {
-      "name": "Maritaca AI (Sabiá)",
+      "name": "Maritaca AI",
       "website": "https://chat.maritaca.ai/",
       "pricing": "freemium",
       "privacy": "neutral",
@@ -1251,7 +1251,7 @@
       "best_for": ["research", "benchmarking", "computer-use agents"]
     },
     {
-      "name": "KI-Campus (AI Campus)",
+      "name": "AI Campus",
       "website": "https://ki-campus.org/en",
       "pricing": "free",
       "privacy": "neutral",
