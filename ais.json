@@ -1267,7 +1267,7 @@
       "best_for": ["scenario prediction", "social simulation", "research"]
     },
     {
-      "name": "WolframAlpha",
+      "name": "Wolfram Alpha",
       "website": "https://www.wolframalpha.com",
       "pricing": "freemium",
       "privacy": "neutral",
