@@ -39,6 +39,7 @@ This JSON database powers an AI aggregator app that helps normal users discover 
 - `translator`
 - `presentation maker`
 - `research assistant`
+- `many in one`
 
 *If your AI doesn’t fit, propose a new category via pull request.*
 
