@@ -1429,6 +1429,14 @@
       "privacy": "avoid",
       "login_required": false,
       "best_for": ["roleplay", "image generation", "video generation"]
+    },
+    {
+      "name": "Google Antigravity",
+      "website": "https://antigravity.google.com/",
+      "pricing": "freemium",
+      "privacy": "neutral",
+      "login_required": true,
+      "best_for": ["coding", "software development", "agent orchestration"]
     }
   ]
 }
