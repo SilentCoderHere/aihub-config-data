@@ -1157,6 +1157,14 @@
         "content repurposing",
         "social media marketing"
       ]
+    },
+    {
+      "name": "PixVerse",
+      "website": "https://app.pixverse.ai/",
+      "pricing": "freemium",
+      "privacy": "neutral",
+      "login_required": true,
+      "best_for": ["video generation", "social media content", "creative storytelling"]
     }
   ],
   "writing helper": [
