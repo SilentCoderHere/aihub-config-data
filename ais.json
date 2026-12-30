@@ -1445,6 +1445,14 @@
       "privacy": "neutral",
       "login_required": true,
       "best_for": ["collaboration", "brainstorming", "content creation"]
+    },
+    {
+      "name": "Resin EDA",
+      "website": "https://resineda.com/projects",
+      "pricing": "freemium",
+      "privacy": "friendly",
+      "login_required": true,
+      "best_for": ["PCB design", "schematic design", "electronics engineering"]
     }
   ]
 }
