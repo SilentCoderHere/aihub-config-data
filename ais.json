@@ -145,14 +145,6 @@
       "best_for": ["chat", "research", "writing"]
     },
     {
-      "name": "H2O GPTe",
-      "website": "https://h2ogpte.genai.h2o.ai",
-      "pricing": "freemium",
-      "privacy": "neutral",
-      "login_required": false,
-      "best_for": ["data analysis", "document processing", "business"]
-    },
-    {
       "name": "Dola",
       "website": "https://www.dola.com/chat",
       "pricing": "free",
