@@ -93,7 +93,7 @@
       "website": "https://app.blackbox.ai",
       "pricing": "freemium",
       "privacy": "friendly",
-      "login_required": false,
+      "login_required": true,
       "best_for": ["coding", "debugging", "development"]
     },
     {
