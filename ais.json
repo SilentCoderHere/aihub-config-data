@@ -181,7 +181,7 @@
       "website": "https://gpai.app",
       "pricing": "freemium",
       "privacy": "avoid",
-      "login_required": false,
+      "login_required": true,
       "best_for": ["chat", "writing", "research"]
     },
     {
