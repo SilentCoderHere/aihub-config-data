@@ -125,7 +125,7 @@
       "website": "https://www.meta.ai",
       "pricing": "free",
       "privacy": "avoid",
-      "login_required": true,
+      "login_required": false,
       "best_for": ["chat", "image gen", "creative"]
     },
     {
