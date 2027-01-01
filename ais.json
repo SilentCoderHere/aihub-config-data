@@ -453,7 +453,7 @@
       "website": "https://google.com/ai",
       "pricing": "freemium",
       "privacy": "avoid",
-      "login_required": true,
+      "login_required": false,
       "best_for": ["search integration", "multimodal", "productivity"]
     },
     {
