@@ -197,7 +197,7 @@
       "website": "https://arena.ai",
       "pricing": "free",
       "privacy": "avoid",
-      "login_required": false,
+      "login_required": true,
       "best_for": ["model comparison", "benchmarking", "chat"]
     },
     {
