@@ -401,14 +401,6 @@
       "best_for": ["story generation", "roleplay", "text adventures"]
     },
     {
-      "name": "Llama Tutor",
-      "website": "https://llamatutor.together.ai",
-      "pricing": "free",
-      "privacy": "neutral",
-      "login_required": false,
-      "best_for": ["education", "tutoring", "learning"]
-    },
-    {
       "name": "xPrivo",
       "website": "https://www.xprivo.com",
       "pricing": "freemium",
