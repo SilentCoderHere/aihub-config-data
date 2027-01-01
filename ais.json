@@ -369,14 +369,6 @@
       "best_for": ["Chinese", "search", "multimodal"]
     },
     {
-      "name": "Yupp AI",
-      "website": "https://yupp.ai",
-      "pricing": "free",
-      "privacy": "avoid",
-      "login_required": false,
-      "best_for": ["chat", "creative writing", "entertainment"]
-    },
-    {
       "name": "NilGPT",
       "website": "https://nilgpt.xyz/app",
       "pricing": "free",
