@@ -353,14 +353,6 @@
       "best_for": ["Chinese", "multimodal", "daily use"]
     },
     {
-      "name": "Usul",
-      "website": "https://usul.ai",
-      "pricing": "free",
-      "privacy": "neutral",
-      "login_required": false,
-      "best_for": ["chat", "research", "writing"]
-    },
-    {
       "name": "Ernie",
       "website": "https://ernie.baidu.com",
       "pricing": "free",
