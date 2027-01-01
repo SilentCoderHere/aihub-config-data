@@ -521,14 +521,6 @@
       "best_for": ["long context", "document analysis", "research"]
     },
     {
-      "name": "Mike",
-      "website": "https://app.mikeoss.com/assistant",
-      "pricing": "paid",
-      "privacy": "neutral",
-      "login_required": true,
-      "best_for": ["productivity", "task management", "personal assistant"]
-    },
-    {
       "name": "Sci Bot",
       "website": "https://sci-bot.ru",
       "pricing": "freemium",
