@@ -285,7 +285,7 @@
       "website": "https://paperguide.ai",
       "pricing": "freemium",
       "privacy": "avoid",
-      "login_required": false,
+      "login_required": true,
       "best_for": ["academic research", "literature review", "citation"]
     },
     {
