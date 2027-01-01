@@ -77,7 +77,7 @@
       "website": "https://www.perplexity.ai",
       "pricing": "freemium",
       "privacy": "avoid",
-      "login_required": true,
+      "login_required": false,
       "best_for": ["research", "fact-checking", "summarization"]
     },
     {
