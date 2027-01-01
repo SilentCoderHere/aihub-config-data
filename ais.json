@@ -361,14 +361,6 @@
       "best_for": ["chat", "research", "writing"]
     },
     {
-      "name": "Ernie",
-      "website": "https://ernie.baidu.com",
-      "pricing": "free",
-      "privacy": "avoid",
-      "login_required": true,
-      "best_for": ["Chinese", "search", "multimodal"]
-    },
-    {
       "name": "Yupp AI",
       "website": "https://yupp.ai",
       "pricing": "free",
