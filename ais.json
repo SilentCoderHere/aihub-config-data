@@ -445,7 +445,7 @@
       "website": "https://confer.to",
       "pricing": "freemium",
       "privacy": "friendly",
-      "login_required": false,
+      "login_required": true,
       "best_for": ["meetings", "summarization", "productivity"]
     },
     {
