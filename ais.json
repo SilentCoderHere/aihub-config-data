@@ -457,14 +457,6 @@
       "best_for": ["search integration", "multimodal", "productivity"]
     },
     {
-      "name": "Mercury",
-      "website": "https://chat.inceptionlabs.ai",
-      "pricing": "freemium",
-      "privacy": "neutral",
-      "login_required": false,
-      "best_for": ["chat", "research", "writing"]
-    },
-    {
       "name": "Baidu Wenxin",
       "website": "https://wenxin.baidu.com",
       "pricing": "free",
