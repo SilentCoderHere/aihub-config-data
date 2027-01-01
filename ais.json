@@ -433,14 +433,6 @@
       "best_for": ["Southeast Asian", "regional AI", "research"]
     },
     {
-      "name": "MiMo Studio",
-      "website": "https://aistudio.xiaomimimo.com/#/c",
-      "pricing": "freemium",
-      "privacy": "avoid",
-      "login_required": false,
-      "best_for": ["multimodal", "creative", "Chinese"]
-    },
-    {
       "name": "Confer",
       "website": "https://confer.to",
       "pricing": "freemium",
