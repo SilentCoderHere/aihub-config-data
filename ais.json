@@ -477,7 +477,7 @@
       "website": "https://yiyan.baidu.com",
       "pricing": "free",
       "privacy": "avoid",
-      "login_required": true,
+      "login_required": false,
       "best_for": ["Chinese", "multimodal", "assistance"]
     },
     {
