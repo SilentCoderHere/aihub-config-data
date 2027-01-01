@@ -429,7 +429,7 @@
       "website": "https://playground.sea-lion.ai",
       "pricing": "free",
       "privacy": "neutral",
-      "login_required": false,
+      "login_required": true,
       "best_for": ["Southeast Asian", "regional AI", "research"]
     },
     {
