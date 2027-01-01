@@ -301,7 +301,7 @@
       "website": "https://scispace.com",
       "pricing": "free",
       "privacy": "avoid",
-      "login_required": false,
+      "login_required": true,
       "best_for": ["pdf chat", "literature review", "academic"]
     },
     {
