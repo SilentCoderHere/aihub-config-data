@@ -341,7 +341,7 @@
       "website": "https://thaura.ai",
       "pricing": "freemium",
       "privacy": "friendly",
-      "login_required": false,
+      "login_required": true,
       "best_for": ["private chat", "secure AI", "creative"]
     },
     {
