@@ -185,14 +185,6 @@
       "best_for": ["chat", "writing", "research"]
     },
     {
-      "name": "Public AI",
-      "website": "https://publicai.co/chat",
-      "pricing": "free",
-      "privacy": "neutral",
-      "login_required": false,
-      "best_for": ["open access", "research", "chat"]
-    },
-    {
       "name": "Arena",
       "website": "https://arena.ai",
       "pricing": "free",
@@ -247,14 +239,6 @@
       "privacy": "friendly",
       "login_required": true,
       "best_for": ["multi-model", "image gen", "video gen"]
-    },
-    {
-      "name": "TurboSeek",
-      "website": "https://www.turboseek.io",
-      "pricing": "free",
-      "privacy": "friendly",
-      "login_required": false,
-      "best_for": ["fast answers", "research", "search"]
     },
     {
       "name": "Kimi",
