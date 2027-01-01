@@ -381,7 +381,7 @@
       "website": "https://nilgpt.xyz/app",
       "pricing": "free",
       "privacy": "friendly",
-      "login_required": false,
+      "login_required": true,
       "best_for": ["private chat", "uncensored", "creative"]
     },
     {
