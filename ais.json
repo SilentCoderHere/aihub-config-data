@@ -213,7 +213,7 @@
       "website": "https://dr.miromind.ai",
       "pricing": "free",
       "privacy": "neutral",
-      "login_required": false,
+      "login_required": true,
       "best_for": ["chat", "writing", "productivity"]
     },
     {
