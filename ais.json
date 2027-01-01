@@ -1159,6 +1159,19 @@
       ]
     },
     {
+      "name": "LobbyClip",
+      "website": "https://www.lobbyclip.com/",
+      "pricing": "paid",
+      "privacy": "neutral",
+      "login_required": false,
+      "best_for": [
+        "photo animation",
+        "duo videos",
+        "short videos"
+      ]
+    },
+
+    {
       "name": "PixVerse",
       "website": "https://app.pixverse.ai/",
       "pricing": "freemium",
