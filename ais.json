@@ -866,7 +866,7 @@
     },
     {
       "name": "Qwen Studio",
-      "website": "https://qwen.ai",
+      "website": "https://chat.qwen.ai",
       "pricing": "freemium",
       "privacy": "neutral",
       "login_required": false,
