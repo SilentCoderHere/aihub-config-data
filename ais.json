@@ -601,14 +601,6 @@
       "best_for": ["chat", "creative", "productivity"]
     },
     {
-      "name": "RuFlo",
-      "website": "https://flo.ruv.io",
-      "pricing": "free",
-      "privacy": "neutral",
-      "login_required": false,
-      "best_for": ["Russian", "chat", "research"]
-    },
-    {
       "name": "Reddit",
       "website": "https://www.reddit.com/answers",
       "pricing": "freemium",
