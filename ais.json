@@ -1395,7 +1395,7 @@
       "website": "https://musely.ai",
       "pricing": "freemium",
       "privacy": "neutral",
-      "login_required": true,
+      "login_required": false,
       "best_for": ["writing", "image generation", "music generation"]
     },
     {
