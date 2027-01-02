@@ -674,7 +674,7 @@
     },
     {
       "name": "PayPerQ",
-      "website": "https://ppq.ai",
+      "website": "https://ppq.ai/chat",
       "pricing": "paid",
       "privacy": "neutral",
       "login_required": true,
