@@ -533,7 +533,7 @@
       "website": "https://sci-bot.ru",
       "pricing": "freemium",
       "privacy": "avoid",
-      "login_required": false,
+      "login_required": true,
       "best_for": ["scientific research", "academic assistance", "science"]
     },
     {
