@@ -1271,7 +1271,7 @@
       "website": "https://www.mirofish.ai",
       "pricing": "free",
       "privacy": "neutral",
-      "login_required": false,
+      "login_required": true,
       "best_for": ["scenario prediction", "social simulation", "research"]
     },
     {
