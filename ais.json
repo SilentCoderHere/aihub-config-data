@@ -1199,7 +1199,7 @@
       "website": "https://scira.ai",
       "pricing": "freemium",
       "privacy": "neutral",
-      "login_required": true,
+      "login_required": false,
       "best_for": ["research", "web search", "academic analysis"]
     },
     {
