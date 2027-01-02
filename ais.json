@@ -753,14 +753,6 @@
       "best_for": ["uncensored chat", "image gen", "writing"]
     },
     {
-      "name": "Aura Chat",
-      "website": "https://chataura.com.br",
-      "pricing": "freemium",
-      "privacy": "neutral",
-      "login_required": true,
-      "best_for": ["uncensored chat", "roleplay", "writing"]
-    },
-    {
       "name": "Evaristo.ai",
       "website": "https://evaristo.ai",
       "pricing": "free",
