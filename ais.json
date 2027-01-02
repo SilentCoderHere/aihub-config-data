@@ -617,14 +617,6 @@
       "best_for": ["community answers", "research", "trends"]
     },
     {
-      "name": "Copilot 365",
-      "website": "https://m365.cloud.microsoft/chat",
-      "pricing": "paid",
-      "privacy": "avoid",
-      "login_required": true,
-      "best_for": ["microsoft 365", "productivity", "business"]
-    },
-    {
       "name": "Chat Jimmy",
       "website": "https://chatjimmy.ai",
       "pricing": "free",
