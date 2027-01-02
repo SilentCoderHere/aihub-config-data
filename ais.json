@@ -537,14 +537,6 @@
       "best_for": ["scientific research", "academic assistance", "science"]
     },
     {
-      "name": "Kai",
-      "website": "https://kai9000.com/app",
-      "pricing": "free",
-      "privacy": "friendly",
-      "login_required": false,
-      "best_for": ["chat", "creative writing", "roleplay"]
-    },
-    {
       "name": "Okara",
       "website": "https://okara.ai/chat",
       "pricing": "freemium",
