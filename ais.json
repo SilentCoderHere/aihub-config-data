@@ -817,14 +817,6 @@
       "best_for": ["conversation", "research", "summarization"]
     },
     {
-      "name": "Internxt AI",
-      "website": "https://ai.internxt.com",
-      "pricing": "free",
-      "privacy": "friendly",
-      "login_required": false,
-      "best_for": ["research", "coding", "general questions"]
-    },
-    {
       "name": "Chub AI",
       "website": "https://chub.ai",
       "pricing": "freemium",
