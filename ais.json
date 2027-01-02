@@ -893,14 +893,6 @@
       "best_for": ["conversation", "uncensured", "multimodal generation"]
     },
     {
-      "name": "Atlas Cloud",
-      "website": "https://www.atlascloud.ai",
-      "pricing": "paid",
-      "privacy": "neutral",
-      "login_required": true,
-      "best_for": ["multimodal generation", "video creation", "image editing"]
-    },
-    {
       "name": "Unlimited AI",
       "website": "https://unlimitedai.org/chat",
       "pricing": "free",
@@ -1390,6 +1382,14 @@
     }
   ],
   "many in one": [
+    {
+      "name": "Atlas Cloud",
+      "website": "https://www.atlascloud.ai",
+      "pricing": "paid",
+      "privacy": "neutral",
+      "login_required": true,
+      "best_for": ["multimodal generation", "video creation", "image editing"]
+    },
     {
       "name": "Musely.ai",
       "website": "https://musely.ai",
