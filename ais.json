@@ -613,7 +613,7 @@
       "website": "https://www.reddit.com/answers",
       "pricing": "freemium",
       "privacy": "avoid",
-      "login_required": true,
+      "login_required": false,
       "best_for": ["community answers", "research", "trends"]
     },
     {
