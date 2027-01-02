@@ -1001,7 +1001,7 @@
       "website": "https://opencode.ai",
       "pricing": "freemium",
       "privacy": "neutral",
-      "login_required": false,
+      "login_required": true,
       "best_for": ["coding", "debugging", "research"]
     },
     {
