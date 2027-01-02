@@ -597,7 +597,7 @@
       "website": "https://ellydee.ai",
       "pricing": "freemium",
       "privacy": "friendly",
-      "login_required": false,
+      "login_required": true,
       "best_for": ["chat", "creative", "productivity"]
     },
     {
