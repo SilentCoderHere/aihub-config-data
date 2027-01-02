@@ -693,7 +693,7 @@
       "website": "https://giga.chat",
       "pricing": "freemium",
       "privacy": "avoid",
-      "login_required": true,
+      "login_required": false,
       "best_for": ["Russian", "multimodal", "creative"]
     },
     {
