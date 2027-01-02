@@ -578,10 +578,10 @@
     },
     {
       "name": "Maple AI",
-      "website": "https://trymaple.ai",
+      "website": "https://app.maple.ai",
       "pricing": "freemium",
       "privacy": "friendly",
-      "login_required": false,
+      "login_required": true,
       "best_for": ["chat", "productivity", "writing"]
     },
     {
