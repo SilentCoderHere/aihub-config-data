@@ -634,10 +634,10 @@
     },
     {
       "name": "StepFun",
-      "website": "https://www.stepfun.com",
+      "website": "https://studio.stepfun.ai",
       "pricing": "freemium",
       "privacy": "avoid",
-      "login_required": false,
+      "login_required": true,
       "best_for": ["multimodal", "creative", "Chinese"]
     },
     {
