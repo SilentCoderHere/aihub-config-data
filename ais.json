@@ -685,7 +685,7 @@
       "website": "https://alice.yandex.ru",
       "pricing": "freemium",
       "privacy": "avoid",
-      "login_required": true,
+      "login_required": false,
       "best_for": ["Russian", "voice", "yandex"]
     },
     {
