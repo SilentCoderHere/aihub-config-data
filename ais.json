@@ -973,7 +973,7 @@
       "best_for": ["scheduling", "messaging", "shopping"]
     },
     {
-      "name": "Cursor Agents",
+      "name": "Grok Build",
       "website": "https://cursor.com/agents",
       "pricing": "freemium",
       "privacy": "friendly",
