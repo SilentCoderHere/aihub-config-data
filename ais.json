@@ -1289,7 +1289,7 @@
       "website": "https://chatgpt.com/translate",
       "pricing": "freemium",
       "privacy": "neutral",
-      "login_required": true,
+      "login_required": false,
       "best_for": [
         "translation",
         "language learning",
