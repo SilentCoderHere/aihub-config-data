@@ -1005,14 +1005,6 @@
       "best_for": ["coding", "debugging", "research"]
     },
     {
-      "name": "Tinfoil",
-      "website": "https://tinfoil.sh",
-      "pricing": "freemium",
-      "privacy": "friendly",
-      "login_required": true,
-      "best_for": ["private conversation", "research", "coding"]
-    },
-    {
       "name": "Augure Chat",
       "website": "https://chat.augureai.ca",
       "pricing": "freemium",
