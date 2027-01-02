@@ -1435,7 +1435,7 @@
       "website": "https://bold-spider-9493fdfdbdbdbdbdbbffbbffbfdbf.puter.site/",
       "pricing": "freemium",
       "privacy": "neutral",
-      "login_required": false,
+      "login_required": true,
       "best_for": ["coding", "writing", "research"]
     },
     {
