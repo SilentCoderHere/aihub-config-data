@@ -1057,7 +1057,7 @@
       "website": "https://uncensored.chat",
       "pricing": "freemium",
       "privacy": "friendly",
-      "login_required": true,
+      "login_required": false,
       "best_for": ["conversation", "roleplay", "creative writing"]
     },
     {
