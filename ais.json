@@ -1105,7 +1105,7 @@
       "website": "https://pi.ai/talk",
       "pricing": "free",
       "privacy": "avoid",
-      "login_required": true,
+      "login_required": false,
       "best_for": ["conversation", "brainstorming", "emotional support"]
     }
   ],
