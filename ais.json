@@ -713,14 +713,6 @@
       "best_for": ["stock analysis", "financial research", "market"]
     },
     {
-      "name": "DeepCogito",
-      "website": "https://chat.deepcogito.com",
-      "pricing": "free",
-      "privacy": "neutral",
-      "login_required": false,
-      "best_for": ["reasoning", "research", "technical"]
-    },
-    {
       "name": "Base44",
       "website": "https://app.base44.com",
       "pricing": "freemium",
